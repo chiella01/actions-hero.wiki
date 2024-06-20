@@ -11,4 +11,3 @@ Steps:
 4-Create a subnet
 5-Associate the subnet with the RT
 6-Create a SG
-[repository](https://github.com/chiella01/actions-hero/wiki/Terraform-Project-One/_edit)
