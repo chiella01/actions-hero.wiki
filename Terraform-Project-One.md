@@ -4,7 +4,7 @@ Create a deployment of an EC2 instance using terraform with specific parameters
 * Access to SSH and RDP from a single IP address
 * Address to https from anywhere
 
-* Steps:
+Steps:
 * create a VPC
 * Create an IGW
 * Create a custom route table
